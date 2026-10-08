@@ -16,12 +16,12 @@ redirect_from:
 
 I am Zeyu Qin (秦泽钰), a forth-year Ph.D. Candidate of [Computer Science & Engineering](https://cse.hkust.edu.hk/) at [Hong Kong University of Science and Technology](https://hkust.edu.hk/) (HKUST). My advisor is [Prof. Minhao Cheng](https://cmhcbb.github.io/) and [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).
 
-**I am currently doing research on long-horizon agents at [Kimi](https://www.moonshot.ai/) (Kimi K3, K2.7, K2.6, K2.5, K2 thinking)**. I have also had wonderful internship experiences at MSRA GenAI group, Inclusion AI (Ant Group), Alibaba DAMO Academy (Now Tongyi Lab), and Tencent AI Lab (Now Hunyuan Frontier). My research interests broadly span _Long-Horizon Agents, Reasoning, and Scalable Oversight_.  
+**I am currently doing research on RL and long-horizon agents at [Kimi](https://www.moonshot.ai/) (Kimi K3, K2.7, K2.6, K2.5, K2 thinking)**. I have also had wonderful internship experiences at MSRA GenAI group, Inclusion AI (Ant Group), Alibaba DAMO Academy (Now Tongyi Lab), and Tencent AI Lab (Now Hunyuan Frontier). My research interests broadly span _Long-Horizon Agents, Reasoning, and Scalable Oversight_.  
 
 
 Currently, I am focusing on:        
 1) **Long-Horizon Agent**: Developing Generalizable Long-Horizon Agent        
-2) **Scaling Training-time and Testing-time Compute**: Scaling Synthetic Data to Activate Capacity and Enable Fast Adaptation    
+2) **Scaling Training-time and Testing-time Compute**: Scaling RL and Synthetic Data to Activate Capacity and Enable Fast Adaptation    
 3) **Reliable Supervision for Alignment**: Providing Reliable Supervision Signals for Safety                  
 
 
@@ -123,6 +123,10 @@ Rui Min\*, **Zeyu Qin\* $^{\dagger}$**, Li Shen, Minhao Cheng.
 -------
 
 ## Collaboration with Excellent Researchers
+
+- **AutoDataBench: Can Agents Write the Data That Feeds the Self-Improvement Loop?**     
+Haotian Luo\*, Haoyu Wang\*, **Zeyu Qin\***, Huanjin Yao\*, Yibo Wang, Zhuotao Tian, Shuai Wang, Jiaya Jia.       
+*Arxiv, 2026* [[arxiv](https://arxiv.org/abs/2609.35025)]  
 
 - **UltraHorizon: Benchmarking Agent Capabilities in Ultra Long-Horizon Scenarios**     
 Haotian Luo\*, Huaisong Zhang\*, Xuelin Zhang\*, Haoyu Wang\*, **Zeyu Qin\***, Wenjie Lu\*, Guozheng Ma, Haiying He, Yingsha Xie, Qiyang Zhou, Zixuan Hu, Hongze Mi, Yibo Wang, Naiqiang Tan, Hong Chen, Yi R. Fung, Chun Yuan, Li Shen.    
