@@ -14,7 +14,7 @@ redirect_from:
 
 # 🎓 About Me
 
-I am Zeyu Qin (秦泽钰), a forth-year Ph.D. Candidate of [Computer Science & Engineering](https://cse.hkust.edu.hk/) at [Hong Kong University of Science and Technology](https://hkust.edu.hk/) (HKUST). My advisor is [Prof. Minhao Cheng](https://cmhcbb.github.io/) and [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).
+I am Zeyu Qin (秦泽钰). I received my Ph.D. in [Computer Science & Engineering](https://cse.hkust.edu.hk/) from [The Hong Kong University of Science and Technology](https://hkust.edu.hk/) (HKUST), advised by [Prof. Minhao Cheng](https://cmhcbb.github.io/) and [Prof. Shuai Wang](https://www.cse.ust.hk/~shuaiw/).
 
 **I am currently doing research on RL and long-horizon agents at [Kimi](https://www.moonshot.ai/) (Kimi K3, K2.7, K2.6, K2.5, K2 thinking)**. I have also had wonderful internship experiences at MSRA GenAI group, Inclusion AI (Ant Group), Alibaba DAMO Academy (Now Tongyi Lab), and Tencent AI Lab (Now Hunyuan Frontier). My research interests broadly span _RL, Long-Horizon Agents, Reasoning, and Scalable Oversight_.  
 
